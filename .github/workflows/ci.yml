@@ -50,7 +50,7 @@ jobs:
       - name: Resolve golangci-lint version
         id: golangci-lint-version
         run: echo "version=$(make -s print-golangci-lint-version)" >> "$GITHUB_OUTPUT"
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ steps.golangci-lint-version.outputs.version }}
           args: --timeout=5m --build-tags=integration
